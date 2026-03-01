@@ -1,0 +1,96 @@
+.container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+}
+
+.card {
+  background: #1e1e2f;
+  padding: 20px;
+  border-radius: 16px;
+  width: 300px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+.visor {
+  background: #111;
+  color: #00ff88;
+  text-align: right;
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-size: 26px;
+  min-height: 50px;
+}
+
+.erro {
+  color: #ff4d4d;
+  font-size: 14px;
+}
+
+.teclado {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #2e2e42;
+  color: white;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #3d3d5c;
+}
+
+.operador {
+  background: #4e73df;
+}
+
+.operador:hover {
+  background: #2e59d9;
+}
+
+.igual {
+  background: #1cc88a;
+}
+
+.igual:hover {
+  background: #17a673;
+}
+
+.historico {
+  margin-top: 15px;
+  max-height: 120px;
+  overflow-y: auto;
+  background: #111;
+  padding: 10px;
+  border-radius: 8px;
+  color: #ccc;
+  font-size: 12px;
+}
+
+.historico h3 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  color: #888;
+}
+
+.historico ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.historico li {
+  padding: 4px 0;
+  border-bottom: 1px solid #222;
+}

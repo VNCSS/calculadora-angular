@@ -1,0 +1,45 @@
+<div class="container">
+  <div class="card">
+
+    <div class="visor">
+      {{ calculadora.valorAtual() }}
+    </div>
+
+    <div class="teclado">
+
+      <button (click)="calculadora.limpar()">C</button>
+      <button (click)="calculadora.apagarUltimo()">DEL</button>
+      <button (click)="calculadora.definirOperador('/')">÷</button>
+      <button (click)="calculadora.definirOperador('*')">×</button>
+
+      <button (click)="calculadora.adicionarNumero('7')">7</button>
+      <button (click)="calculadora.adicionarNumero('8')">8</button>
+      <button (click)="calculadora.adicionarNumero('9')">9</button>
+      <button (click)="calculadora.definirOperador('-')">−</button>
+
+      <button (click)="calculadora.adicionarNumero('4')">4</button>
+      <button (click)="calculadora.adicionarNumero('5')">5</button>
+      <button (click)="calculadora.adicionarNumero('6')">6</button>
+      <button (click)="calculadora.definirOperador('+')">+</button>
+
+      <button (click)="calculadora.adicionarNumero('1')">1</button>
+      <button (click)="calculadora.adicionarNumero('2')">2</button>
+      <button (click)="calculadora.adicionarNumero('3')">3</button>
+      <button class="igual" (click)="calculadora.calcular()">=</button>
+
+      <button class="zero" (click)="calculadora.adicionarNumero('0')">0</button>
+      <button (click)="calculadora.adicionarDecimal()">.</button>
+
+    </div>
+
+    <div class="historico">
+  <h3>Histórico</h3>
+  <ul>
+    @for (item of calculadora.historico(); track item) {
+      <li>{{ item }}</li>
+    }
+  </ul>
+</div>
+
+  </div>
+</div>
